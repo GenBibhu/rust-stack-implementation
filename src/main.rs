@@ -53,8 +53,8 @@ fn pop_from_stack(vec: &mut Vec<i32>) {
     if vec.len() == 0 {
         println!("Stack is empty");
     } else {
-        let value = vec.pop().unwrap();
-        println!("Popped {}", value);
+        let value = vec.pop();
+        println!("Popped {:?}", value);
     }
 }
 
